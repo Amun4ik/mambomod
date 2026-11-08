@@ -1,5 +1,6 @@
 ﻿l_english:
 
+# EVENTS
  mamboprices.1.t: "The Beer Purity Law"
  mamboprices.1.d: "Our brewers have long complained of inferior ingredients and dishonest practices, and our princes have heard them. In 1516, we proclaim the Reinheitsgebot, restricting beer to barley, hops, and water. Though the decree is meant to regulate prices and protect our brewers, it soon becomes a mark of quality. Merchants across Europe begin to seek out beer brewed under our law, and the demand for pure beer rises throughout the known world."
  mamboprices.1.a: "Enact the Beer Purity Law"
@@ -10,11 +11,13 @@
  mamboprices.2.a: "Found the Saltpeter Works"
  SALTPETER: "Saltpeter Works"
  
+ # OTHER
  mambo_malaria: "Malaria"
  darkage_disaster: "Dark Age"
  potato_in_ireland_title: "Potato in Ireland"
  potato_in_ireland_desc: "Potato in Ireland"
  
+ # CULTURES
  gallo: "Gallo"
  kashubian: "Kashubian"
  slunzoki: "Slunzoki"
@@ -41,3 +44,27 @@
  laz: "Laz"
  mingrelian: "Mingrelian"
  mari: "Mari"
+ Assyrian: "Assyrian"
+ 
+ # RELIGIONS
+ nestorian: "Nestorian"
+ 
+ # COUNTRIES
+ ASR: "Assyria"
+ 
+ # IDEAS
+ ASR_ideas: "Assyrian ideas"
+ asr_conversion: "Conversion"
+ asr_conversion_desc: "WIP"
+ asr_reconquest: "Reconquest"
+ asr_reconquest_desc: "WIP"
+ asr_horsemen: "Horsemen"
+ asr_horsemen_desc: "WIP"
+ asr_faith: "Faith"
+ asr_faith_desc: "WIP"
+ asr_tolerance: "Tolerance"
+ asr_tolerance_desc: "WIP"
+ asr_siege: "Siege"
+ asr_siege_desc: "WIP"
+ asr_irrigation: "Irrigation"
+ asr_irrigation_desc: "WIP"

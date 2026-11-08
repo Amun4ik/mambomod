@@ -3,7 +3,7 @@
 owner = VEN
 controller = VEN
 culture = albanian
-religion = orthodox
+religion = catholic
 capital = "Durrës"
 trade_goods = salt
 hre = no

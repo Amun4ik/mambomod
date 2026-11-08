@@ -1,0 +1,94 @@
+#Country Name: Please see filename.
+
+graphical_culture = muslimgfx
+
+color = { 223  0  0 }
+revolutionary_colors = { 252 100 100 }
+
+historical_idea_groups = {
+	defensive_ideas
+	religious_ideas
+	trade_ideas
+	offensive_ideas
+	innovativeness_ideas
+	economic_ideas
+	diplomatic_ideas
+	spy_ideas
+}
+
+historical_units = {
+	persian_footsoldier
+	persian_cavalry_charge
+	persian_shamshir
+	qizilbash_cavalry
+	tofongchis_musketeer
+	topchis_artillery
+	afsharid_reformed
+	afsharid_reformed_infantry
+	muslim_mass_infantry
+	muslim_dragoon
+	persian_rifle
+}
+
+monarch_names = {
+	"Enosh #0" = 60
+	"Cephas #0" = 40
+	"Avdimi #0" = 20
+	"Abimalek #0" = 0
+	"Isaac #0" = 0
+	"Adlai #0" = 0
+	"Maadai #0" = 0
+	"Sargon #0" = 0
+	"Ashur #0" = 0
+	"Sennacherib #0" = 0
+	"Ashurbanipal #0" = 0
+	"Ashurnasirpal #0" = 0
+	"Adad #0" = 0
+	"Enlil #0" = 0
+	"Chama #0" = 0
+	"Pethion #0" = 0
+	"Rachim #0" = 0
+	"Ezekiel #0" = 0
+	"Emmanuel #0" = 0
+	"Magna #0" = 0
+	"Yeshua #0" = 0
+	"Yousef #0" = 0
+	"Tolmai #0" = 0
+	"Surin #0" = 0
+	"Shamir #0" = 0
+	"Tudiya #0" = 0
+	
+	"Chanina #0" = -1
+	"Talitha #0" = -1
+	"Mariam #0" = -1
+}
+
+leader_names = {
+	Taddai
+	Nehor
+	Ashur
+	Narsai
+	Oran
+	Saad
+	Shalmai
+	Enosh
+	Rachim
+	Yuhannon
+	Acacius
+	Abraham
+}
+
+ship_names = {
+	Sargon
+	Ashur
+	Abraham
+	Nineveh
+	Arbeles
+	Kalkhu
+	Sharrukin
+	Harran
+	Karkmish
+	Yuhannon
+	Nabopolassar
+	Akkad
+}
