@@ -44,13 +44,16 @@
  laz: "Laz"
  mingrelian: "Mingrelian"
  mari: "Mari"
- Assyrian: "Assyrian"
+ assyrian: "Assyrian"
+ lowlands_group: "Lowland"
+ aramaic_culture_group: "Aramaic"
  
  # RELIGIONS
  nestorian: "Nestorian"
  
  # COUNTRIES
  ASR: "Assyria"
+ ASR_ADJ: "Assyrian"
  
  # IDEAS
  ASR_ideas: "Assyrian ideas"
