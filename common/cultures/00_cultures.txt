@@ -1645,8 +1645,7 @@ french	= {
 			Tandrec Tanetbiu Tanetlowen Tanguistl Tancostyla Tedvil Tephaine Thomine Tibourge Tiburge 
 			Trifine Tristana Uriell Seva Perenn Meonre Ilcum Guigoëdon Drichglur Berthildis Argantmoet
 		}
-	}
-	dynasty_names = {
+	    dynasty_names = {
 		"de Valois" "de Bourbon" "de la Tour" "d'Anjou" 
 		"de Lorraine" "de Foix" "de Montfort" "de Blois" "de Penthievre" "de Dreux"
 		"de Rohan" "de Bar" "d'Albert" "d'Escoubleau" "de Neufville" "de Bourgogne"
@@ -1658,8 +1657,8 @@ french	= {
 		"de Barrau" "de La Fayette" "d'Armagnac" "de Rougé" "du Quenoy" "de Ficquelmont"
 		"de Talleyrand" "de Saintignon" "von Luxemburg" "de Montmorency" "de Savoie"
 		"de Vaudemont" "de Nicolaÿ"
-	}
-	male_names = {
+	    }
+	    male_names = {
 		Édouard Érrard Étienne Adémar Adrien Aimery Alain 
 		Aldebert Aldéric Alphonse Amaury Amédée Ancel André Antoine Archambaud Arnaud 
 		Arnault Arnoul Aubry Aymar Barthélémi Baudouin Benoît Bérenger Bernard Bertrand Bohemond 
@@ -1669,8 +1668,8 @@ french	= {
 		Jaufré Jaspert Jean Jourdain Julien Léon Léonard Lothaire Louis Loup Mathieu Maurice Nicolas Ogier Onfroi Orson Othon
 		Payen Philippe Pierre Raimbaut Raoul Raymond Raynaud Renaud Richard Robert Robin Roger Rorgues Roubaud Savary Sigismond Simon Thibault Thiébaut 
 		Thierry Thomas Valeran Yves
-	}
-	female_names = {
+	    }
+	    female_names = {
 		Éléonore Élodie Étiennette Adèle Adalmode Adelaide Adelinde 
 		Agnès Aléarde Alice Aliénor Agathe
 		Alix Almodis Amelie Anne Antoinette Arsinde Aude Aurengarde 
@@ -1682,9 +1681,8 @@ french	= {
 		Isabeau Isabelle Jeanne Judith Julienne Mafalda Mahaut Margot Marguerite Marie Marthe
 		Mascarose Mathilde Mélisande Mélisende Mélusine Péronelle Pernelle Perinne Pernette Plaisance 
 		Raymonde Sarrazine Solène Sophie Stéphanie Sybille Tiburge Valence Yolande
-	}
-}
-		
+	    }
+    }
 	anglois = {
 		primary = AVE
 		dynasty_names = { 
