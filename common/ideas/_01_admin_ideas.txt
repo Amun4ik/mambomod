@@ -242,11 +242,8 @@ expansion_ideas = {
 	ai_will_do = {
 		factor = 0.5
 		modifier = {
-			factor = 2000
-			OR = {
-				has_idea_group = exploration_ideas
-				is_colonial_nation = yes
-			}
+			factor = 5000
+			is_colonial_nation = yes
 		}
 		modifier = {
 			factor = 10
