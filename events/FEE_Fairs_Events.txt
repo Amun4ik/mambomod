@@ -13,7 +13,7 @@ country_event = {
 
 	trigger = {
 		ai = no
-		NOT = { has_global_flag = fee_trading_fairs_enabled }
+		has_global_flag = fee_trading_fairs_enabled
 		NOT = { is_institution_enabled = global_trade }
 	}
 

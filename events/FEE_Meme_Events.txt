@@ -527,7 +527,6 @@ country_event = {
 	immediate = {
 		set_global_flag = FEE_Meme_Happened
 		set_global_flag = fee_meme_active
-		set_global_flag = fee_trading_fairs_enabled
 	}
 }
 
