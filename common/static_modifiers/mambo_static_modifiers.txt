@@ -93,6 +93,8 @@ base_values = {
 	
 	#Anbennar
 	yearly_patriarch_authority = -0.005
+	
+	global_colonial_growth = -10
 }
 
 ruler_adm = {
@@ -108,6 +110,8 @@ ruler_adm = {
 	monthly_lunar_legitimacy = 0.15
 	# MAMBO
 	global_unrest = -0.3
+	build_cost = -0.01
+	stability_cost_modifier = -0.02
 }
 
 ruler_dip = {
@@ -121,6 +125,8 @@ ruler_dip = {
 	monthly_lunar_legitimacy = 0.25
 	# MAMBO
 	diplomatic_reputation = 0.2
+	naval_forcelimit_modifier = 0.01
+	sailors_recovery_speed = 0.02
 }
 
 ruler_mil = {
@@ -135,6 +141,8 @@ ruler_mil = {
 	monthly_lunar_legitimacy = 0.50
 	# MAMBO
 	manpower_recovery_speed = 0.02
+	land_maintenance_modifier = -0.01
+	land_forcelimit_modifier = 0.01
 }
 
 inflation = {

@@ -29,7 +29,7 @@ WoC_cuzco_1 = {
 				}
 				authority = 20
 			}
-			army_size = 12
+			army_size = 8
 			legitimacy_equivalent = 90
 		}
 		effect = {
@@ -253,7 +253,7 @@ WoC_cuzco_3 = {
 		}
 		trigger = {
 			OR = {
-				army_size = 10
+				army_size = 8
 				army_size_percentage = 0.9
 				is_at_war = yes
 			}
@@ -657,9 +657,9 @@ WoC_inca_1 = {
 		}
 		trigger = {
 			army_tradition = 40
-			army_size = 80
+			army_size = 50
 			OR = {
-				army_size = 120
+				army_size = 80
 				army_size_percentage = 0.9
 			}
 			OR = {
@@ -1285,14 +1285,14 @@ WoC_inca_3 = {
 		required_missions = { INC_economy }
 		position = 11
 		provinces_to_highlight = {
-			trade_goods = grain
+			trade_goods = corn
 			owned_by = ROOT
 			NOT = { has_building = farm_estate }
 			NOT = { development = 15 }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
-				trade_goods = grain 
+				trade_goods = corn
 				OR = {
 					has_building = farm_estate
 					development = 15
@@ -1655,10 +1655,18 @@ WoC_inca_4 = {
 			owned_by = ROOT 
 			trade_goods = gold
 		}
-		trigger = {
-			development_in_provinces = {
-				trade_goods = gold
-				value = 70
+		OR = {
+			trigger = {
+				development_in_provinces = {
+					trade_goods = gold
+					value = 35
+				}
+			}
+			trigger = {
+				development_in_provinces = {
+					trade_goods = silver
+					value = 70
+				}
 			}
 		}
 		effect = {
@@ -1858,7 +1866,7 @@ WoC_inca_5 = {
 				textile = 3
 				development_in_provinces = {
 					trade_goods = cloth
-					value = 100
+					value = 50
 				}
 			}
 		}

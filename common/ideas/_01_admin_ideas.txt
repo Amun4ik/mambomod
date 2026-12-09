@@ -242,7 +242,7 @@ expansion_ideas = {
 	ai_will_do = {
 		factor = 0.5
 		modifier = {
-			factor = 5000
+			factor = 500
 			is_colonial_nation = yes
 		}
 		modifier = {
@@ -273,6 +273,10 @@ expansion_ideas = {
 					technology_group = muslim
 				}
 			}
+		}
+		modifier = {
+			factor = 50000
+			is_colonial_nation = yes
 		}
 	}
 }
