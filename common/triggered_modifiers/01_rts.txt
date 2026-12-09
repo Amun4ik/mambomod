@@ -49,7 +49,7 @@ east_african_tech_mod = {
 	}
 	
 	global_institution_spread = -0.25
-	embracement_cost = 1.5
+	embracement_cost = 1
 }
 
 central_african_tech_mod = {
@@ -59,7 +59,7 @@ central_african_tech_mod = {
 	}
 	
 	global_institution_spread = -0.35
-	embracement_cost = 2.5
+	embracement_cost = 1.5
 }
 
 chinese_tech_mod = {
@@ -79,7 +79,7 @@ nomad_group_tech_mod = {
 	}
 	
 	global_institution_spread = -0.35
-	embracement_cost = 2
+	embracement_cost = 1
 }
 
 sub_saharan_tech_mod = {
@@ -89,7 +89,7 @@ sub_saharan_tech_mod = {
 	}
 	
 	global_institution_spread = -0.45
-	embracement_cost = 2
+	embracement_cost = 1
 }
 
 north_american_tech_mod = {
@@ -99,7 +99,7 @@ north_american_tech_mod = {
 	}
 	
 	global_institution_spread = -0.5
-	embracement_cost = 4.5
+	embracement_cost = 2.5
 }
 
 mesoamerican_tech_mod = {
@@ -109,7 +109,7 @@ mesoamerican_tech_mod = {
 	}
 	
 	global_institution_spread = -0.5
-	embracement_cost = 4.5
+	embracement_cost = 2.5
 }
 
 south_american_tech_mod = {
@@ -119,7 +119,7 @@ south_american_tech_mod = {
 	}
 	
 	global_institution_spread = -0.5
-	embracement_cost = 4.5
+	embracement_cost = 2.5
 }
 
 andean_tech_mod = {
@@ -129,7 +129,7 @@ andean_tech_mod = {
 	}
 	
 	global_institution_spread = -0.5
-	embracement_cost = 4.5
+	embracement_cost = 2.5
 }
 
 aboriginal_tech_tech_mod = {
@@ -139,7 +139,7 @@ aboriginal_tech_tech_mod = {
 	}
 	
 	global_institution_spread = -0.5
-	embracement_cost = 7.5
+	embracement_cost = 3.5
 }
 
 polynesian_tech_tech_mod = {
@@ -149,7 +149,7 @@ polynesian_tech_tech_mod = {
 	}
 	
 	global_institution_spread = -0.5
-	embracement_cost = 7.5
+	embracement_cost = 3.5
 }
 
 high_american_tech_mod = {
