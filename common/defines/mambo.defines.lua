@@ -15,5 +15,5 @@ NDefines.NEconomy.MINIMUM_INTERESTS = 0.5						-- _EDEF_MINIMUM_INTERESTS_
 NDefines.NEconomy.TRADED_FRACTION_FOR_BONUS = 0.30
 NDefines.NAI.AI_USES_HISTORICAL_IDEA_GROUPS = 1
 NDefines.NMilitary.NATIVE_FEROCITY_IMPACT = 0.1					-- how many percentage each ferocity gives in combat bonus
-NDefines.NCountry.MAX_CROWN_COLONIES = 1,							-- How many province a country can hold in a colonial region before creating a colonial nation
-NDefines.NEconomy.INFLATION_ACTION_REDUCTION = 2,
+NDefines.NCountry.MAX_CROWN_COLONIES = 1						-- How many province a country can hold in a colonial region before creating a colonial nation
+NDefines.NEconomy.INFLATION_ACTION_REDUCTION = 2
