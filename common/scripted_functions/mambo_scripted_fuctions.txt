@@ -43,34 +43,161 @@ can_colonize_province = {
 			is_node_in_trade_company_region = yes
 		}
 	}
-	condition = {
-		tooltip = "colorlessness_ColonyRegionRestriction"
-		potential = {
-			FROM = {
-				is_colonial_nation = yes
-			}
-		}
-		allow = {
-			FROM = {
-				capital_scope = {
-					colonial_region = ROOT
-				}
-			}
-		}
-	}
-	condition = {
-		tooltip = "tordesillas_tooltip"
-		potential = {
-			FROM = {
-				is_colonial_nation = yes
-			}
-		}
-		allow = {
-			FROM = {
-				capital_scope = {
-					colonial_region = ROOT
-				}
-			}
-		}
-	}
+    condition = {
+        tooltip = "colonial_expansion_limit_tooltip"
+        potential = {
+            FROM = { is_colonial_nation = yes }
+        }
+        allow = {
+            FROM = { capital_scope = { colonial_region = ROOT } }
+        }
+    }
+    condition = {
+        tooltip = "por_historicalcolony"
+        potential = {
+            NOT = { is_year = 1600 }
+            FROM = {
+                ai = yes
+                OR = {
+                    tag = POR
+                }
+            }
+            OR = {
+                colonial_region = colonial_mexico
+                colonial_region = colonial_peru
+                colonial_region = colonial_colombia
+                colonial_region = colonial_la_plata
+                colonial_region = colonial_canada
+                colonial_region = colonial_eastern_america
+                colonial_region = colonial_louisiana
+                colonial_region = colonial_california
+                colonial_region = colonial_alaska
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
+    condition = {
+        tooltip = "cas_historicalcolony"
+        potential = {
+            NOT = { is_year = 1600 }
+            FROM = {
+                ai = yes
+                OR = {
+                    tag = CAS
+                    tag = SPA
+                }
+            }
+            OR = {
+                colonial_region = colonial_brazil
+                colonial_region = colonial_eastern_america
+                colonial_region = colonial_canada
+                colonial_region = colonial_alaska
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
+    condition = {
+        tooltip = "eng_historicalcolony"
+        potential = {
+            NOT = { is_year = 1600 }
+            FROM = {
+                ai = yes
+                OR = {
+                    tag = ENG
+                    tag = GBR
+                }
+            }
+            OR = {
+                colonial_region = colonial_brazil
+                colonial_region = colonial_mexico
+                colonial_region = colonial_peru
+                colonial_region = colonial_colombia
+                colonial_region = colonial_la_plata
+                colonial_region = colonial_california
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
+    condition = {
+        tooltip = "fra_historicalcolony"
+        potential = {
+            NOT = { is_year = 1600 }
+            FROM = {
+                ai = yes
+				tag = FRA
+            }
+            OR = {
+                colonial_region = colonial_brazil
+                colonial_region = colonial_mexico
+                colonial_region = colonial_peru
+                colonial_region = colonial_colombia
+                colonial_region = colonial_la_plata
+                colonial_region = colonial_california
+                colonial_region = colonial_alaska
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
+    condition = {
+        tooltip = "ned_historicalcolony"
+        potential = {
+            NOT = { is_year = 1600 }
+            FROM = {
+                ai = yes
+				tag = NED
+            }
+            OR = {
+                colonial_region = colonial_brazil
+                colonial_region = colonial_mexico
+                colonial_region = colonial_peru
+                colonial_region = colonial_colombia
+                colonial_region = colonial_la_plata
+                colonial_region = colonial_canada
+                colonial_region = colonial_louisiana
+                colonial_region = colonial_california
+                colonial_region = colonial_alaska
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
+    condition = {
+        tooltip = "minor_historicalcolony"
+        potential = {
+            NOT = { is_year = 1600 }
+            FROM = {
+                ai = yes
+                OR = {
+                    tag = DAN
+                    tag = NOR
+                    tag = SWE
+                    tag = SCA
+                    tag = SCO
+                    tag = BRI
+                }
+            }
+            OR = {
+                colonial_region = colonial_brazil
+                colonial_region = colonial_mexico
+                colonial_region = colonial_peru
+                colonial_region = colonial_colombia
+                colonial_region = colonial_la_plata
+                colonial_region = colonial_louisiana
+                colonial_region = colonial_california
+                colonial_region = colonial_alaska
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
 }
