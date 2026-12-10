@@ -223,7 +223,7 @@ can_colonize_province = {
     condition = {
         tooltip = "por_nocaribes"
         potential = {
-            NOT = { is_year = 1520 }
+            NOT = { is_year = 1510 }
             FROM = {
                 ai = yes
                 tag = POR
