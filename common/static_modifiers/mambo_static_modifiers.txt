@@ -90,6 +90,7 @@ base_values = {
 	tolerance_of_heathens_capacity = 3
 	max_flagships = 1 #1.35
 	num_of_parliament_issues = 10 #1.35
+	colony_cost_modifier = -0.2
 	
 	#Anbennar
 	yearly_patriarch_authority = -0.005

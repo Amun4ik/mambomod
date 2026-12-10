@@ -1,4 +1,4 @@
-NDefines.NMilitary.MIN_MONTHLY_MANPOWER = 0.005						-- 100 men/month is minimum
+NDefines.NMilitary.MIN_MONTHLY_MANPOWER = 0.01						-- 100 men/month is minimum
 NDefines.NEconomy.TRADE_ADDED_VALUE_MODIFER = 0.00
 NDefines.NMilitary.CANNOT_RETREAT_DAYS = 8 						-- How many days combat has to last before one side can retreat
 NDefines.NMilitary.DAYS_PER_PHASE = 2								-- How many days each fire and shock phase lasts
@@ -15,3 +15,5 @@ NDefines.NEconomy.MINIMUM_INTERESTS = 0.5						-- _EDEF_MINIMUM_INTERESTS_
 NDefines.NEconomy.TRADED_FRACTION_FOR_BONUS = 0.30
 NDefines.NAI.AI_USES_HISTORICAL_IDEA_GROUPS = 1
 NDefines.NMilitary.NATIVE_FEROCITY_IMPACT = 0.1					-- how many percentage each ferocity gives in combat bonus
+NDefines.NCountry.MAX_CROWN_COLONIES = 1,							-- How many province a country can hold in a colonial region before creating a colonial nation
+NDefines.NEconomy.INFLATION_ACTION_REDUCTION = 2,
