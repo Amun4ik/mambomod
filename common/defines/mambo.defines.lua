@@ -14,3 +14,4 @@ NDefines.NEconomy.BANKRUPTCY_PROVINCE_DEVASTATION_GAIN = 0		-- Devastation gaine
 NDefines.NEconomy.MINIMUM_INTERESTS = 0.5						-- _EDEF_MINIMUM_INTERESTS_
 NDefines.NEconomy.TRADED_FRACTION_FOR_BONUS = 0.30
 NDefines.NAI.AI_USES_HISTORICAL_IDEA_GROUPS = 1
+NDefines.NMilitary.NATIVE_FEROCITY_IMPACT = 0.1					-- how many percentage each ferocity gives in combat bonus

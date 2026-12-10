@@ -3,6 +3,8 @@ rise_of_the_ottomans = {
 	monthly_ottoman_decadence = -1
 	ottoman_decadence_gain_modifier = -0.5
 	land_forcelimit_modifier = 0.25 # RW modifier
+	naval_forcelimit_modifier = 0.25 # MAMBO
+	global_manpower_modifier = 0.1 # MAMBO
 }
 
 zenith_of_the_ottomans = {

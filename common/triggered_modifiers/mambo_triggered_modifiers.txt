@@ -1,4 +1,3 @@
-
 mambo_nomoscowdebt = {
 	potential = {
 		tag = MOS

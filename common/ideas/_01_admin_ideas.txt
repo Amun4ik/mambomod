@@ -221,7 +221,7 @@ expansion_ideas = {
 		merchants = 1
 	}
 	faster_colonists = {
-		global_colonial_growth = 25
+		global_colonial_growth = 10
 	}
 	vice_roys  = {
 		global_tariffs = 0.15

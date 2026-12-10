@@ -4,5 +4,5 @@ tm_md_portugal_colonists = {
 		tag = POR
 	}
 	trigger = {}
-	global_colonial_growth = 50
+	global_colonial_growth = 20
 }

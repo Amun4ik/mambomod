@@ -258,7 +258,7 @@ exploration_ideas = {
 		range = 0.5
 	}
 	land_of_opportunity = {
-		global_colonial_growth = 25
+		global_colonial_growth = 10
 	}
 	factories = {
 		trade_company_governing_cost = -0.1

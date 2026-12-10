@@ -200,4 +200,38 @@ can_colonize_province = {
             always = no
         }
     }
+    condition = {
+        tooltip = "newworld_tooyearly"
+        potential = {
+            NOT = { is_year = 1475 }
+            OR = {
+                continent = north_america
+                continent = south_america
+            }
+            FROM = {
+                ai = yes
+                capital_scope = {
+                    NOT = { continent = north_america }
+                    NOT = { continent = south_america }
+                }
+            }
+        }
+        allow = {
+            always = no
+        }
+    }
+    condition = {
+        tooltip = "por_nocaribes"
+        potential = {
+            NOT = { is_year = 1520 }
+            FROM = {
+                ai = yes
+                tag = POR
+            }
+            colonial_region = colonial_the_carribean
+        }
+        allow = {
+            always = no
+        }
+    }
 }
