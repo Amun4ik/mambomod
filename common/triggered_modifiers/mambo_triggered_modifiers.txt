@@ -85,7 +85,6 @@ mambo_swedenindependence = {
 		NOT = { has_country_flag = mambo_swedenindependence}
 	}
 
-	liberty_desire = 50
+	liberty_desire = 30
 	land_forcelimit = 2
-	land_morale = 0.05
 }
