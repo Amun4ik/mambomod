@@ -14,10 +14,10 @@ historical_idea_groups = {
 	influence_ideas
 	offensive_ideas
 	economic_ideas
-	imperialismus0
+	exploration_ideas
 	quality_ideas
 	administrative_ideas
-	exploration_ideas
+	imperialismus0
 	zentra0
 	wehrpflicht0
 	propaganda0

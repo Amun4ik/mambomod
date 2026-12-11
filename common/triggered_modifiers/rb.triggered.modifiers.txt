@@ -63,7 +63,7 @@ RB_MissionToCivilize = {
 	trigger = {
 		is_colonial_nation = yes
 	}
-	global_unrest = -7.0 # Let's keep Mexico from imploding.
-	governing_capacity_modifier = 0.5 # They need a large boost.
+	global_unrest = -3.0 # Let's keep Mexico from imploding.
+	governing_capacity_modifier = 0.25 # They need a large boost.
 }
 

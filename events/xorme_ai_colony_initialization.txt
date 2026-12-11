@@ -20,14 +20,12 @@ country_event = {
 	}
 
 	immediate = {
-		add_treasury = 325
+		add_treasury = 100
 		add_stability = 1
 
 		capital_scope = {
 			build_to_forcelimit = {
-				infantry = 0.7
-				cavalry = 0.1
-				artillery = 0.2
+				infantry = 0.8
 			}
 		}
 

@@ -17,7 +17,7 @@ luck = {
 	improve_relation_modifier = 0.25
 
 	#government
-	global_unrest = -1
+	global_unrest = -2
 	republican_tradition = 0.5
 	horde_unity = 1.5
 	legitimacy = 1
@@ -41,7 +41,7 @@ ai_nation = {
 	max_absolutism = 20 #Cuz ai cant use the disaster
 	fort_maintenance_modifier = -0.5 #For proper fort logic
 	global_tax_income = 4 #Extra 0.4 ducat for early game
-	governing_capacity = 250 #Fixes pdx big brain (-_-)
+	governing_capacity = 100 #Fixes pdx big brain (-_-)
 	global_supply_limit_modifier = 0.25 #REDUCE ARMY EVAL ERRORS + LESS LAG IN LATE GAME
 }
 
@@ -312,4 +312,9 @@ self_governing_colony_subject = {
 	land_forcelimit_modifier = 0.25
 	global_colonial_growth = -10
 	land_forcelimit	= 1.5
+}
+appanage_subject = {
+	global_tax_income = -1.5
+	land_forcelimit	= -1.5
+	naval_forcelimit = -3
 }

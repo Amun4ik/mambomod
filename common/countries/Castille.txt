@@ -12,8 +12,8 @@ historical_idea_groups = {
 	exploration_ideas
 	offensive_ideas
 	katholisch0
-	quality_ideas
 	expansion_ideas
+	quality_ideas
 	trade_ideas
 	maritime_ideas
 	administrative_ideas
