@@ -28,22 +28,3 @@ on_country_released - {
 		}	
 	}
 }
-on_war_ended = {
-	if = {
-		limit = {
-			OR = {
-				AND = {
-					tag = SWE
-					FROM = { tag = DAN }
-				}
-				AND = {
-					tag = DAN
-					FROM = { tag = SWE }
-				}
-			}
-		}
-		SWE = {
-			set_country_flag = mambo_swedenindependence
-		}
-	}
-}
