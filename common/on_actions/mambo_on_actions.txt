@@ -28,18 +28,22 @@ on_country_released - {
 		}	
 	}
 }
-on_war_lost = {
+on_war_ended = {
 	if = {
 		limit = {
-			tag = SWE
-			is_subject = yes
-			FROM = {
-				OR = {
+			OR = {
+				AND = {
+					tag = SWE
+					FROM = { tag = DAN }
+				}
+				AND = {
 					tag = DAN
-					is_overlord_of = ROOT
+					FROM = { tag = SWE }
 				}
 			}
 		}
-		set_country_flag = mambo_swedenindependencelost
+		SWE = {
+			set_country_flag = mambo_swedenindependence
+		}
 	}
 }

@@ -77,15 +77,15 @@ mambo_swedenindependence = {
 		tag = SWE
 		is_subject_of = DAN
 		NOT = { is_year = 1521 }
-		NOT = { has_country_flag = mambo_swedenindependencelost }
+		NOT = { has_country_flag = mambo_swedenindependence }
 	}
 	trigger = {
 		is_subject_of = DAN
 		NOT = { is_year = 1521 }
-		NOT = { has_country_flag = mambo_swedenindependencelost }
+		NOT = { has_country_flag = mambo_swedenindependence}
 	}
 
-	liberty_desire = 100
+	liberty_desire = 50
 	land_forcelimit = 2
 	land_morale = 0.05
 }
