@@ -12,9 +12,9 @@ historical_idea_groups = {
 	innovativeness_ideas
 	influence_ideas
 	mercenary0
+	exploration_ideas
 	administrative_ideas
 	trade_ideas
-	exploration_ideas
 	reformiert0
 	quality_ideas
 	kolonialimperium0

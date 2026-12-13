@@ -1979,7 +1979,7 @@ country_event = {
 	option = {
 		name = FEE_Genoa_Events.33.OPT1
 		ai_chance = {
-			factor = 50
+			factor = 25
 		}
 
 		create_colony_mission_reward = {
@@ -1990,10 +1990,10 @@ country_event = {
 	option = {
 		name = FEE_Genoa_Events.33.OPT2
 		ai_chance = {
-			factor = 0
+			factor = 25
 		}
 
-		add_mercantilism = -3
+		add_mercantilism = 3
 	}
 }
 
