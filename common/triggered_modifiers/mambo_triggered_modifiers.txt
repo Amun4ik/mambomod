@@ -28,4 +28,43 @@ mambo_savenovgorod = {
     }
 	can_not_declare_war = yes
 }
+mambo_savecastile = {
+	potential = {
+		tag = CAS
+		NOT = { is_year = 1480 }
+	}
+	trigger = {
+		ai = yes
+		is_at_war = no
+		POR = { ai = yes }
+		GRA = { ai = yes }
+		ARA = { ai = yes }
+		num_of_rebel_controlled_provinces = 3
+	}
+	global_tax_income = 36
+	manpower_recovery_speed = 0.25
+	land_maintenance_modifier = -0.25
+}
+mambo_rise_of_safavids = {
+	potential = {
+		current_age = age_of_discovery
+		tag = ARL	
+	}
+	trigger = {
+		current_age = age_of_discovery
+	}
+	land_forcelimit = 8
+	global_tax_income = 36
+	land_morale = 0.15
+}
+mambo_swedenindependence = {
+	potential = {
+		tag = SWE
+		is_subject_of = DAN
+		NOT = { is_year = 1521 }
+		NOT = { has_country_flag = mambo_swedenindependence }
+	}
 
+	liberty_desire = 30
+	land_forcelimit = 2
+}
