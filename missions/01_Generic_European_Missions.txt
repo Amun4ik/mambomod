@@ -295,13 +295,13 @@ gen_europe_hre_theocracy = {
 				army_size = root
 			}
 			root = {
-				NOT = { army_size = 30 }
+				NOT = { army_size = 15 }
 			}
 		}
 
 		trigger = {
 			OR = {
-				army_size = 30
+				army_size = 15
 				all_neighbor_country = {
 					NOT = { army_size = root }
 				}

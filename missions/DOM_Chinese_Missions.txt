@@ -972,7 +972,7 @@ DOM_Qing_Missions_1_b_formable = {
 				}
 			}
 			else = { army_tradition = 80 } 
-			army_size = 150 
+			army_size = 75
 			
 		}
 		effect = {
@@ -1493,7 +1493,7 @@ DOM_Qing_Missions_2 = {
 		}
 		trigger = { 
 			is_or_was_tag = { tag = MCH }
-			army_size = 25 
+			army_size = 12
 			OR = { 
 				power_projection = 50 
 				grown_by_development = 150 

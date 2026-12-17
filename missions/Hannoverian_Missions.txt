@@ -158,7 +158,7 @@ hannoverian_group_1 = {
 					NOT = { exists = SAX }
 					NOT = { exists = THU }
 				}
-				army_size = 25
+				army_size = 12
 			}
 		}
 

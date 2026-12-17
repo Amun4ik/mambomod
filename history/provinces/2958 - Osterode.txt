@@ -3,7 +3,7 @@
 owner = TEU
 controller = TEU
 capital = "Osterode"
-culture = lower_saxon
+culture = prussian
 religion = catholic
 trade_goods = grain
 hre = no

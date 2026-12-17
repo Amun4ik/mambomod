@@ -343,7 +343,7 @@ woc_boh_first_branch = {
 				}
 			}
 			else = {
-				army_size = 50
+				army_size = 25
 			}
 			is_subject = no
 		}
@@ -1884,7 +1884,7 @@ woc_boh_third_branch = {
 		position = 4
 		
 		trigger = {
-			army_size = 25
+			army_size = 15
 			prestige = 40
 			custom_trigger_tooltip = {
 				tooltip = boh_most_army_hre

@@ -4229,7 +4229,7 @@ ave_row_5 = {
 			num_of_man_of_war = 10
 			num_of_marines = 20
 			army_size_percentage = 1
-			army_size = 50
+			army_size = 25
 			monthly_mil = 10
 		}	
 		effect = {
@@ -4792,7 +4792,7 @@ gbr_ave_row_5 = {
 		}		
 		trigger = {
 			#max_manpower = 40
-			army_size = 50
+			army_size = 25
 			if = {
 				limit = { has_dlc = "Cradle of Civilization" }
 				army_professionalism = 0.2
@@ -4833,7 +4833,7 @@ gbr_ave_row_5 = {
 		trigger = { 
 			reform_level = 4
 			max_manpower = 120
-			army_size = 80
+			army_size = 40
 			if = {
 				limit = { has_dlc = "Cradle of Civilization" }
 				army_professionalism = 0.4

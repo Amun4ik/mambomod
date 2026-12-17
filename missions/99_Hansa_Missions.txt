@@ -25,7 +25,7 @@ lubeck_missions_1 = {
 							value = 125 
 						}
 					}
-					army_size = 8 
+					army_size = 4 
 				}
 			}
 		}

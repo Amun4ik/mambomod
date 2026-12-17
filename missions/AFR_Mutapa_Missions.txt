@@ -138,7 +138,7 @@ mutapa_vassal_missions_slot = {
 			else = {
 				total_own_and_non_tributary_subject_development = 700
 			}
-			army_size = 100
+			army_size = 50
 		}
 		effect = {
 			add_power_projection = {
@@ -1054,7 +1054,7 @@ mutapa_modernize_missions_slot = {
 				}
 				any_subject_country = {
 					primary_culture = nguni
-					land_forcelimit = 20
+					land_forcelimit = 10
 					has_global_modifier_value = {
 						which = discipline
 						value = 0.1

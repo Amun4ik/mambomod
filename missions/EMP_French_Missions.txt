@@ -1540,7 +1540,7 @@ emp_france_missions_4 = {
 				owned_by = ROOT
 				has_building = university
 			}
-			land_forcelimit = 100
+			land_forcelimit = 50
 		}
 		effect = {
 			custom_tooltip = emp_ven_plague_doctor_training_tt

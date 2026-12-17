@@ -18,10 +18,13 @@ french_missions_1 = {
 			area = normandy_area 
 			NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 		}
-		trigger = { 
-			normandy_area = { 
-				type = all 
-				country_or_non_sovereign_subject_holds = ROOT 
+		trigger = {
+			calc_true_if = {
+				all_province = {
+					area = normandy_area
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				amount = 5
 			}
 		}
 		effect = {
@@ -3382,7 +3385,7 @@ french_missions_3_normal_continued = {
 				has_manpower_building_trigger = yes 
 				value = 25 
 			}
-			army_size = 150
+			army_size = 75
 		}
 		effect = { 
 			custom_tooltip = fra_enable_musketeer_reform_tt

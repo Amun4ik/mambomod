@@ -2766,17 +2766,17 @@ DOM_japanse_missions_5 = {
 			}
 			if = { 
 				limit = { current_age = age_of_discovery ai = no } 
-				army_size = 40 
+				army_size = 20 
 			}
 			else_if = {
 				limit = { current_age = age_of_reformation ai = no } 
-				army_size = 65 
+				army_size = 30 
 			}
 			else_if = {
 				limit = { current_age = age_of_absolutism ai = no } 
-				army_size = 80
+				army_size = 40
 			}
-			else = { army_size = 40 }
+			else = { army_size = 20 }
 		}
 		effect = {
 			country_event = { id = flavor_jap.66 } #Execute Order 66!

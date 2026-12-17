@@ -645,7 +645,7 @@ fin_missions_3 = {
 				is_defender_of_faith = yes 
 			}
 			religious_unity = 1 
-			army_size = 100
+			army_size = 50
 			stability = 3 
 			capital_scope = { development = 40 } 
 		}

@@ -3,7 +3,7 @@
 owner = TEU
 controller = TEU
 capital = "Marienburg"
-culture = lower_saxon
+culture = prussian
 religion = catholic
 trade_goods = naval_supplies
 hre = no

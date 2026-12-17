@@ -1180,7 +1180,7 @@ gen_indian_muslim = {
 		}
 		
 		trigger = {
-			army_size = 60
+			army_size = 30
 			artillery_fraction = 0.3
 		}
 		

@@ -555,7 +555,7 @@ NED_2 = {
 		trigger = {  
 			OR = {
 				army_size_percentage = 1
-				army_size = 10
+				army_size = 8
 			}
 		} 
 
@@ -2277,7 +2277,7 @@ NED_4_1 = {
 		position = 5
 
 		trigger = {  
-			army_size = 30
+			army_size = 15
 			OR = {
 				army_tradition = 25
 				army_professionalism = 0.1
@@ -2298,7 +2298,7 @@ NED_4_1 = {
 		required_missions = { NED_military_reforms } 
 
 		trigger = {  
-			army_size = 75
+			army_size = 35
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"
@@ -2359,7 +2359,7 @@ NED_4_1 = {
 		} 
 	
 		trigger = {  
-			army_size = 200
+			army_size = 100
 			num_of_battles = { amount = 200 }
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				region = low_countries_region

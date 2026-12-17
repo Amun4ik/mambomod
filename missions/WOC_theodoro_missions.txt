@@ -336,7 +336,7 @@ feo_2 = {
 					exists = GEN
 				}
 				AND = {
-					army_size = 5
+					army_size = 3
 					OR = {
 						is_rival = GEN
 						GEN = {

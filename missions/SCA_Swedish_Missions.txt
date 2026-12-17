@@ -2048,7 +2048,7 @@ swe_kalmar_union_mission_slot = {
 		required_missions = { swe_the_carolean_units }
 		provinces_to_highlight = {}
 		trigger = {
-			num_of_carolean = 20
+			num_of_carolean = 10
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"
@@ -4485,7 +4485,7 @@ swe_norse_mission_slot = {
 			government_rank = 3
 			religious_unity = 1
 			land_forcelimit = 80
-			army_size = 80
+			army_size = 40
 			num_of_cities = 60
 		}
 		effect = {

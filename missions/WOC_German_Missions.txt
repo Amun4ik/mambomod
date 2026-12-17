@@ -1619,7 +1619,7 @@ JHC_GER_3_ger = {
 			else = {
 				total_development = 500
 			}
-			army_size = 200
+			army_size = 100
 			power_projection = 25
 			if = {
 				limit = {
@@ -2377,7 +2377,7 @@ JHC_GER_4_hlr = {
 			else = {
 				total_development = 200
 			}
-			army_size = 200
+			army_size = 100
 			power_projection = 25
 			if = {
 				limit = {

@@ -2051,7 +2051,7 @@ tur_egyptian_conquest = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			army_size = 30
+			army_size = 25
 			num_of_generals = 2
 			OR = {
 				custom_trigger_tooltip = {
@@ -2994,7 +2994,7 @@ tur_arabian_conquest = {
 				num_of_janissaries = 10
 			}
 			else = {
-				army_size = 35
+				army_size = 30
 			}
 		}
 		effect = {

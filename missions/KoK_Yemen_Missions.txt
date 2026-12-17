@@ -1349,7 +1349,7 @@ KoK_YEM_missions_2_RAS_religious = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			army_size = 200
+			army_size = 100
 			total_development = 1000
 		}
 		effect = {
@@ -1492,7 +1492,7 @@ KoK_YEM_missions_3_RAS_religious = {
 			else = {
 				total_development = 300
 			}
-			army_size = 60
+			army_size = 30
 		}
 		effect = {
 			add_stability_or_adm_power = yes

@@ -663,7 +663,7 @@ east_african_militar_slot = {
 		icon = mission_zim_strong_rulership
 		required_missions = {  }
 		trigger = {
-			army_size = 8
+			army_size = 5
 			army_size_percentage = 0.8
 			grown_by_development = 30
 		}

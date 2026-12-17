@@ -2771,7 +2771,7 @@ nov_rus_russian_navy = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			naval_forcelimit = 80
+			naval_forcelimit = 60
 			navy_size_percentage = 1
 		}
 		effect = {
@@ -4174,7 +4174,7 @@ rus_russian_navy = {
 		trigger = {
 			num_of_admirals = 2
 			navy_size_percentage = 0.8
-			naval_forcelimit = 100
+			naval_forcelimit = 80
 			navy_tradition = 50
 		}
 		effect = {

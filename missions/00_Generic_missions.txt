@@ -106,7 +106,7 @@ military_missions = { #Series name is displayed over the slot?
 	assemble_an_army = {
 		icon = mission_assemble_an_army
 		required_missions = { conquer_states }
-		trigger = { army_size = 80 }
+		trigger = { army_size = 40 }
 		effect = {
 			add_army_tradition_or_mil_power = { amount = 20 }
 			add_country_modifier = {

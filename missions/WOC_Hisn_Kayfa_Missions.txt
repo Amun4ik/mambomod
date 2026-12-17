@@ -192,7 +192,7 @@ hsn_first_branch = {
 		}
 
 		trigger = {
-			army_size = 60
+			army_size = 30
 			army_tradition = 70
 			num_of_owned_provinces_with = {
 				has_manpower_building_trigger = yes
@@ -219,7 +219,7 @@ hsn_first_branch = {
 		}
 		
 		trigger = {
-			army_size = 100
+			army_size = 50
 			OR = {
 				army_tradition = 80
 				army_professionalism = 0.6

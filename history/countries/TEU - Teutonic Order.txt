@@ -1,8 +1,8 @@
 government = theocracy
 add_government_reform = monastic_order_reform
 government_rank = 1
-primary_culture = lower_saxon
-add_accepted_culture = prussian
+primary_culture = prussian
+add_accepted_culture = pruthenian
 religion = catholic
 technology_group = western
 historical_friend = LIV

@@ -146,7 +146,7 @@ venice_missions_slot_1_standing_army = {
 			else = {
 				OR = {
 					army_tradition = 50
-					army_size = 50
+					army_size = 25
 				}
 			}
 			has_mil_advisor_3 = yes
@@ -234,7 +234,7 @@ venice_missions_slot_1_standing_army = {
 				has_forcelimit_building_trigger = yes
 			}
 			OR = {
-				army_size = 200
+				army_size = 100
 				has_global_modifier_value = {
 					which = discipline
 					value = 0.15

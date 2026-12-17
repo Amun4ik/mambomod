@@ -56,7 +56,7 @@ mambo_savecastile = {
 		ARA = { ai = yes }
 		num_of_rebel_controlled_provinces = 3
 	}
-	global_tax_income = 30
+	global_tax_income = 24
 	manpower_recovery_speed = 0.25
 	land_maintenance_modifier = -0.25
 }
@@ -68,9 +68,9 @@ mambo_rise_of_safavids = {
 	trigger = {
 		current_age = age_of_discovery
 	}
-	land_forcelimit = 5
+	land_forcelimit = 8
 	global_tax_income = 24
-	land_morale = 0.1
+	land_morale = 0.15
 }
 mambo_swedenindependence = {
 	potential = {
@@ -86,5 +86,5 @@ mambo_swedenindependence = {
 	}
 
 	liberty_desire = 30
-	land_forcelimit = 2
+	land_forcelimit = 1.5
 }

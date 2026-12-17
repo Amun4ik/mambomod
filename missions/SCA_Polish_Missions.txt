@@ -202,7 +202,7 @@ poland_sca_slot_1_b = {
 			}
 			OR = {
 				crown_land_share = 55 
-				army_size = 100 
+				army_size = 50
 				num_of_estate_privileges = {	
 					estate = estate_nobles 
 					value = 6 
@@ -348,7 +348,7 @@ poland_sca_slot_1_plc_1 = {
 			}
 			OR = {
 				crown_land_share = 55 
-				army_size = 100 
+				army_size = 50
 				num_of_estate_privileges = {	
 					estate = estate_nobles 
 					value = 6 
@@ -2588,7 +2588,7 @@ poland_sca_slot_3_b = {
 			else = {
 				OR = { 
 					num_of_heavy_ship = 250 
-					army_size = 1000 
+					army_size = 500 
 					monthly_income = 1000 
 				}
 			}
@@ -3016,7 +3016,7 @@ poland_sca_slot_3_plc_1 = {
 			else = {
 				OR = { 
 					navy_size = 500 
-					army_size = 1000 
+					army_size = 500 
 					monthly_income = 1000 
 				}
 			}
@@ -3127,7 +3127,7 @@ poland_sca_slot_4_a = {
 				army_professionalism = 1 
 			}
 			else = { army_tradition = 95 } 
-			army_size = 150 
+			army_size = 75
 			if = { 
 				limit = { 
 					has_estate = estate_cossacks 
@@ -3240,7 +3240,7 @@ poland_sca_slot_4_plc_1 = {
 				army_professionalism = 1 
 			}
 			else = { army_tradition = 95 } 
-			army_size = 150 
+			army_size = 75
 			if = { 
 				limit = { 
 					has_estate = estate_cossacks 

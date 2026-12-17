@@ -150,7 +150,7 @@ cro_1 = {
 				}
 			}
 			else = {
-				army_size = 100
+				army_size = 50
 			}
 		}
 		effect = {

@@ -379,9 +379,11 @@ emp_bra_pru_1_b = {
 				full_idea_group = quantity_ideas
 				full_idea_group = offensive_ideas
 				full_idea_group = defensive_ideas
+				full_idea_group = stehendesheer0
+				full_idea_group = militarismus0
 				monthly_mil = 12
 			}
-			land_forcelimit = 100
+			land_forcelimit = 50
 			OR = { 
 				army_tradition = 90
 				army_professionalism = 0.7
@@ -414,7 +416,7 @@ emp_bra_pru_1_b = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			land_forcelimit = 200
+			land_forcelimit = 100
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"

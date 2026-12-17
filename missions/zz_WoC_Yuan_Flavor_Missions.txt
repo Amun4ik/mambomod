@@ -23,7 +23,7 @@ WoC_yuan_flavor_1 = {
 		provinces_to_highlight = {  } 
 
 		trigger = {  
-			army_size = 40
+			army_size = 20
 			army_tradition = 30
 			num_of_generals = 2
 		} 
@@ -96,7 +96,7 @@ WoC_yuan_flavor_1 = {
 
 		trigger = {  
 			army_tradition = 40
-			army_size = 125
+			army_size = 70
 			num_of_wars = { amount = 15 }
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				value = 10

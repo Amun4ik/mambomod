@@ -912,7 +912,7 @@ WoC_timurids_2_nomad = {
 		trigger = {
 			not_in_mission_preview_mode = { key = TIM }
 			total_development = 2000
-			army_size = 300
+			army_size = 150
 			if = {
 				limit = {
 					OR = {
@@ -1327,7 +1327,7 @@ WoC_timurids_3 = {
 					liberty_desire = 40
 				}
 			}
-			army_size = 30
+			army_size = 15
 		}
 		effect = {
 			country_event_with_option_insight = {
@@ -1369,7 +1369,7 @@ WoC_timurids_3 = {
 		trigger = {
 			total_development = 600
 			prestige = 60
-			army_size = 100
+			army_size = 50
 		}
 		effect = {
 			override_country_name = TIM_GURKANI

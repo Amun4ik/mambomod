@@ -2400,7 +2400,7 @@ WoC_austria_3_germany = {
 
 		trigger = {  
 			not_in_mission_preview_mode = { key = HAB }
-			army_size = 100
+			army_size = 50
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"
@@ -2786,7 +2786,7 @@ WoC_austria_3_1 = {
 					}
 				}
 			}
-			army_size = 250
+			army_size = 125
 		} 
 
 		effect = {  
@@ -4230,7 +4230,7 @@ WoC_austria_5 = {
 			else = {
 				total_own_and_non_tributary_subject_development = 800
 			}
-			army_size = 125
+			army_size = 70
 			OR = {
 				full_idea_group = diplomatic_ideas
 				diplomatic_reputation = 7

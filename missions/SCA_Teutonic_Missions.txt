@@ -4340,7 +4340,7 @@ teu_pru_military_mission_slot = {
 		provinces_to_highlight = {}
 		trigger = {
 			not_in_mission_preview_mode = { key = TEU }
-			army_size = 60
+			army_size = 30
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"
@@ -5370,7 +5370,7 @@ teu_crusader_eastern_conquest_mission_slot = {
 			religious_unity = 0.8
 			num_of_cities = 100
 			cavalry_fraction = 0.5
-			army_size = 100
+			army_size = 50
 		}
 		effect = {
 			country_event = {
@@ -6991,7 +6991,7 @@ teu_dummy_mission_slot_3 = {
 					religious_unity = 0.8
 					num_of_cities = 100
 					cavalry_fraction = 0.5
-					army_size = 100
+					army_size = 50
 				}
 			}
 		}
@@ -7295,7 +7295,7 @@ teu_dummy_mission_slot_4 = {
 						tooltip = teu_prussian_path_tt
 						always = no
 					}
-					army_size = 60
+					army_size = 30
 					if = {
 						limit = {
 							has_dlc = "Cradle of Civilization"

@@ -751,7 +751,7 @@ oceania_missions_slot5 = {
 		position = 2
 		required_missions = { oceania_build_army_mission }
 		trigger = { 
-			army_size = 80 
+			army_size = 40 
 		}
 		effect = {
 			add_country_modifier = {

@@ -11,12 +11,15 @@
  mamboprices.2.a: "Found the Saltpeter Works"
  SALTPETER: "Saltpeter Works"
  
+ flavor_per.79.e: "He must lead us now!"
+ 
  # OTHER
  mambo_malaria: "Malaria"
  darkage_disaster: "Dark Age"
  potato_in_ireland_title: "Potato in Ireland"
  potato_in_ireland_desc: "Potato in Ireland"
  mambo_rise_of_safavids: "Rise of Safavids"
+ mambo_swedishindependence: "Liberty Desire"    
  
  # CULTURES
  gallo: "Gallo"

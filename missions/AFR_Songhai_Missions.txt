@@ -317,7 +317,7 @@ songhai_historical_conquest_slot = {
 					}
 				}
 			}
-			army_size = 25
+			army_size = 12
 		}
 		effect = {
 			if = {

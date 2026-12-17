@@ -1235,7 +1235,7 @@ aq_qoyunlu_fourth = {
 			num_of_generals = 1
 			OR = {
 				army_size_percentage = 0.9
-				army_size = 10
+				army_size = 8
 				manpower_percentage = 0.75
 			}
 		}

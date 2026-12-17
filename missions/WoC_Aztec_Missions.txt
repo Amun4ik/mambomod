@@ -512,7 +512,7 @@ azt_missions_2 = {
 		trigger = {
 			OR = {
 				army_size_percentage = 0.9
-				army_size = 10
+				army_size = 8
 			}
 			
 		} 
@@ -1513,7 +1513,7 @@ azt_missions_3 = {
 				army_reformer = 2
 				has_mil_advisor_3 = yes
 			}
-			army_size = 50
+			army_size = 25
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"
@@ -1882,7 +1882,7 @@ azt_missions_4 = {
 		position = 11
 
 		trigger = {  
-			army_size = 15
+			army_size = 10
 			if = {
 				limit = {
 					has_dlc = "Cradle of Civilization"

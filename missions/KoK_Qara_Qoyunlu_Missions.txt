@@ -1342,7 +1342,7 @@ qara_qoyunlu_fourth = {
 			is_in_deficit = no
 			OR = {
 				army_size_percentage = 0.9
-				army_size = 25
+				army_size = 15
 				manpower_percentage = 0.75
 			}
 			all_subject_country = {

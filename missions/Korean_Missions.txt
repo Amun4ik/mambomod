@@ -1400,10 +1400,10 @@ korea_economic_social_political_path_1 = {
 				has_manufactory_trigger = yes
 			}
 			OR = {
-				army_size = 100
+				army_size = 50
 				AND = {
 					army_size_percentage = 1
-					army_size = 60
+					army_size = 30
 				}
 			}
 		}

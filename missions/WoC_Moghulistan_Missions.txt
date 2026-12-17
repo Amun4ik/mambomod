@@ -359,7 +359,7 @@ woc_moghulistan_2 = {
 		trigger = {  
 			OR = {
 				army_size_percentage = 0.9
-				army_size = 25
+				army_size = 15
 			}
 			num_of_generals = 1
 		} 
@@ -1258,7 +1258,7 @@ woc_moghulistan_5 = {
 						}
 						is_enemy = OIR
 					}
-					army_size = 25
+					army_size = 15
 				}
 				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 					region = mongolia_region
@@ -1394,7 +1394,7 @@ woc_moghulistan_5 = {
 				}
 			}
 			else = {
-				army_size = 30
+				army_size = 20
 			}
 		} 
 

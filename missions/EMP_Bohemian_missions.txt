@@ -501,7 +501,7 @@ emp_bohemia_2 = {
 				}
 			}
 			else = {
-				army_size = 50
+				army_size = 25
 			}
 			is_subject = no
 		}

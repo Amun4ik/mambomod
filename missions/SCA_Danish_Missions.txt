@@ -2552,7 +2552,7 @@ dan_religion_mission_slot = {
 						is_defender_of_faith = yes
 					}
 					manpower_percentage = 0.6
-					army_size = 50
+					army_size = 25
 				}
 				AND = {
 					custom_trigger_tooltip = {
@@ -2917,7 +2917,7 @@ dan_catholic_mission_slot = {
 				is_defender_of_faith = yes
 			}
 			manpower_percentage = 0.6
-			army_size = 50
+			army_size = 25
 		}
 		effect = {
 			custom_tooltip = dan_protect_the_catholic_faith_tt

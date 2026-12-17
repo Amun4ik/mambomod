@@ -1585,7 +1585,7 @@ kok_persia_military_mission_slot_2 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			army_size = 40
+			army_size = 20
 		}
 		effect = {
 			create_general_with_pips = {
@@ -3067,7 +3067,7 @@ kok_persia_military_mission_slot_3 = {
 				army_professionalism = 0.4
 			}
 			else = {
-				army_size = 120
+				army_size = 60
 				has_global_modifier_value = {
 					which = infantry_power
 					value = 0.25

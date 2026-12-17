@@ -2981,10 +2981,10 @@ ITA_non_conquest_4 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			army_size = 120
+			army_size = 60
 			OR = {
 				army_size_percentage = 0.9 
-				army_size = 200
+				army_size = 100
 			}
 			num_of_generals = 1
 			reform_level = 5

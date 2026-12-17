@@ -17,7 +17,7 @@ palatinate_conquest_group = {
 		
 		trigger = {
 			num_of_cities = 7
-			army_size = 15
+			army_size = 10
 		}
 		
 		effect = {

@@ -2012,7 +2012,7 @@ KoK_ARB_hedjaz_najd_bedouin_arb_3 = {
 			NOT = { religion_group = muslim }
 		}
 		trigger = {
-			army_size = 500
+			army_size = 250
 			monthly_income = 500
 			num_of_owned_provinces_with = {
 				religion_group = muslim

@@ -98,7 +98,7 @@ woc_tatars_1 = {
 				}
 			}
 			else = {
-				army_size = 30
+				army_size = 15
 			}
 		} 
 
@@ -1286,7 +1286,7 @@ woc_tatars_5 = {
 		trigger = {  
 			OR = {
 				army_size_percentage = 0.9
-				army_size = 20
+				army_size = 10
 			}
 		} 
 
@@ -1352,7 +1352,7 @@ woc_tatars_5 = {
 				region = central_asia_region
 				value = 10
 			}
-			army_size = 20
+			army_size = 10
 		} 
 
 		effect = {  
@@ -1399,7 +1399,7 @@ woc_tatars_5 = {
 						}
 						is_enemy = OIR
 					}
-					army_size = 25
+					army_size = 12
 				}
 				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 					region = mongolia_region

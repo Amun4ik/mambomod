@@ -210,7 +210,7 @@ dh_tim_india = {
 			kabulistan_area = {
 				owned_by = ROOT
 			}
-			army_size = 40
+			army_size = 20
 		}
 		
 		effect = {

@@ -22,7 +22,7 @@ hanseatic_expansion_tree = {
 		position = 1
 
 		trigger = {
-			army_size = 12
+			army_size = 8
 			army_size_percentage = 1
 		}
 

@@ -2,7 +2,7 @@
 owner = TEU
 controller = TEU
 capital = "Isrutis"
-culture = prussian
+culture = pruthenian
 trade_goods = livestock
 base_tax = 2
 base_production = 2

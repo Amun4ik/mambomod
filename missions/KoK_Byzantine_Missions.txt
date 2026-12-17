@@ -237,7 +237,7 @@ MEE_BYZ_conquest_2 = {
 			OR = {
 				num_of_allies = 2
 				army_size_percentage = 0.9
-				army_size = 10
+				army_size = 8
 			}
 		}
 		effect = {

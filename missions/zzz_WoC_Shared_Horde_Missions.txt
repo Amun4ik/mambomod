@@ -26,7 +26,7 @@ woc_flavor_hordes_1 = {
 	
 		trigger = {  
 			num_of_battles = { amount = 50 }
-			army_size = 50
+			army_size = 25
 			is_at_war = no
 			has_regency = no
 		} 
