@@ -1,8 +1,8 @@
 #2313 - Antioch
 owner = RAM
 controller = RAM
-culture = turkish
-religion = sunni
+culture = armenian
+religion = coptic
 capital = "Sis"
 trade_goods = grain
 base_tax = 2

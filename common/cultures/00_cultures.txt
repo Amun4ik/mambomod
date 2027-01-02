@@ -9177,7 +9177,7 @@ african = {	#Eastern Bantu Groups
 	graphical_culture = africangfx
 	
 	madagasque = {
-		primary = SKA
+		primary = MIR
 		dynasty_names = {
 			Mwenemutapa Rozwi Mutopa Lukeni Loanga
 		}
@@ -9204,6 +9204,7 @@ african = {	#Eastern Bantu Groups
 			Uduak Ufuoma Unathi Uzoma Werknesh Worknesh Yaa Yamikani Yejide Yewande Zola Zuri
 		}
 	}
+	
 	#Tagless Bantu Cultures:
 	takama = {
 		

@@ -1,6 +1,6 @@
 #4020 - Comoros
 
-culture = madagasque #Malagasy
+culture = swahili #Malagasy
 religion = sunni
 capital = "Ndzuwani"
 native_size = 40
