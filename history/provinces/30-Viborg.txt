@@ -4,7 +4,6 @@ owner = SWE
 controller = SWE
 add_core = SWE
 add_core = FIN
-add_claim = NOV
 culture = finnish
 religion = catholic
 hre = no
