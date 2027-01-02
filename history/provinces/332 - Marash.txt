@@ -2,8 +2,8 @@
 
 owner = DUL
 controller = DUL
-culture = armenian
-religion = coptic
+culture = turkish
+religion = sunni
 capital = "Maras"
 trade_goods = wool
 hre = no

@@ -51,7 +51,7 @@
  assyrian: "Assyrian"
  lowlands_group: "Lowland"
  aramaic_culture_group: "Aramaic"
-
+ 
  # RELIGIONS
  nestorian: "Nestorian"
  
@@ -59,7 +59,7 @@
  ASR: "Assyria"
  ASR_ADJ: "Assyrian"
  
- # IDEAS NATIONS
+ # IDEAS
  ASR_ideas: "Assyrian ideas"
  asr_conversion: "Conversion"
  asr_conversion_desc: "WIP"
@@ -75,4 +75,5 @@
  asr_siege_desc: "WIP"
  asr_irrigation: "Irrigation"
  asr_irrigation_desc: "WIP"
+ 
  
